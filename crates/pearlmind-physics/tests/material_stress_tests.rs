@@ -10,14 +10,24 @@ fn titanium_grade5_elastic_stress_and_binary_truth() {
     let stress = axial_stress_mpa(ti.youngs_modulus_gpa, 0.002);
     assert!((stress - 227.6).abs() < 1e-6);
     assert_eq!(
-        binary_structural_integrity(stress, ti.tensile_strength_mpa, 300.0, ti.melting_point_kelvin),
+        binary_structural_integrity(
+            stress,
+            ti.tensile_strength_mpa,
+            300.0,
+            ti.melting_point_kelvin,
+        ),
         1
     );
 
     // 1.0% strain exceeds tensile limit -> Binary Truth returns 0 (failure)
     let over_stress = axial_stress_mpa(ti.youngs_modulus_gpa, 0.01);
     assert_eq!(
-        binary_structural_integrity(over_stress, ti.tensile_strength_mpa, 300.0, ti.melting_point_kelvin),
+        binary_structural_integrity(
+            over_stress,
+            ti.tensile_strength_mpa,
+            300.0,
+            ti.melting_point_kelvin,
+        ),
         0
     );
 }
