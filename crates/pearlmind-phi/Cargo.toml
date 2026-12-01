@@ -1,0 +1,13 @@
+[package]
+name = "pearlmind-phi"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "PHI Imagnetor CAD expansion math, 12m x 8m sealed lab subsystems & ASTM conflict algorithms"
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]
+pearlmind-physics = { path = "../pearlmind-physics" }

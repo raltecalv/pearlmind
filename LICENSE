@@ -1,0 +1,23 @@
+# PearlMind Contributor License & Intellectual Property Charter
+
+Copyright (c) 2026 Raltécalv™ Multiverse Studios.
+Founded by Étielouène Raltécalv Shalvéran.
+Canonical Domain: https://pearlmind.raltecalv.com
+Governing Protocol: RMIASIN Schema Version 0300
+
+## 1. Zero-Copyright Mandate
+All models, meshes, shaders, textures, documentation, and source code
+contributed to PearlMind must be 100% original work or verified public
+domain (CC0 / MIT) with zero third-party commercial copyright or
+trademark infringement.
+
+## 2. Contributor IP Assignment & Attribution Exchange
+Upon formal pull request merge, RFC acceptance, or repository submission
+to PearlMind (https://github.com/raltecalv/pearlmind), legal, patent, and
+commercial ownership of submitted work vests in Raltécalv™ Multiverse
+Studios. In exchange, verified contributors receive:
+- Permanent Git commit, release note, and RMIASIN Schema 0300 attribution
+- Priority early access to private simulation clusters and testbeds
+- Official working group standing across PearlMind's 8 engineering teams
+- Priority consideration for future engineering roles as subsidiaries scale
+- Eligibility for milestone production rewards on deployed subsystems

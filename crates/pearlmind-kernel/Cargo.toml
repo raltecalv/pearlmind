@@ -1,0 +1,13 @@
+[package]
+name = "pearlmind-kernel"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "UMAM 24/7 continuous tick engine, relativistic time compression & Digital Twin AI continuity"
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]
+pearlmind-physics = { path = "../pearlmind-physics" }

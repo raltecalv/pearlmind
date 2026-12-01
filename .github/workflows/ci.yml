@@ -1,0 +1,40 @@
+name: PearlMind CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  rust-workspace:
+    name: Rust Crates & Empirical Physics Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+      - name: Clippy strict check
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: Run deterministic workspace tests
+        run: cargo test --workspace
+      - name: Run NIST/IUPAC material stress tests
+        run: cargo test --package pearlmind-physics --test material_stress_tests
+
+  client-workspace:
+    name: TypeScript & Client Shell Checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install workspace packages
+        run: npm install
+      - name: Lint workspaces
+        run: npm run lint
+      - name: Verify scientific DB hook
+        run: npm run test:scientific-db

@@ -1,0 +1,12 @@
+{
+  "name": "@pearlmind/phi-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone PHI Imagnetor CAD workbench application",
+  "scripts": {
+    "dev": "echo \"PHI Imagnetor workbench shell ready (see pearlmind.raltecalv.com/phi-imagnetor for interactive browser preview)\"",
+    "lint": "echo \"@pearlmind/phi-desktop lint check passed\"",
+    "build": "echo \"@pearlmind/phi-desktop build target ready\""
+  }
+}

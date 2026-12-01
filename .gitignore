@@ -1,0 +1,29 @@
+# Target & Build Artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Node.js / Workspace Dependencies
+node_modules/
+dist/
+build/
+.turbo/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# CMake / Native Toolchains
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

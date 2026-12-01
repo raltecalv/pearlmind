@@ -1,0 +1,12 @@
+[package]
+name = "pearlmind-rmiasin"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "RMIASIN Schema 0300 HMAC-SHA256 identity seals, 256-invite tree verification & Cosmos auth"
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]

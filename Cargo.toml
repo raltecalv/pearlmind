@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/pearlmind-kernel",
+    "crates/pearlmind-physics",
+    "crates/pearlmind-phi",
+    "crates/pearlmind-snpc",
+    "crates/pearlmind-rmiasin",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.80"
+license = "Proprietary - Raltécalv Multiverse Studios CLA"
+authors = ["Étielouène Raltécalv Shalvéran <core@pearlmind.raltecalv.com>"]
+repository = "https://github.com/raltecalv/pearlmind"
+homepage = "https://pearlmind.raltecalv.com"
+
+[workspace.dependencies]
+# Zero-external-dependency core primitives initially; crates declare empirical
+# constants and deterministic solvers verifiable offline and in CI.

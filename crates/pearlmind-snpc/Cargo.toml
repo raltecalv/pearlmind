@@ -1,0 +1,13 @@
+[package]
+name = "pearlmind-snpc"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "PIDOSNPC immigration, Storm Strikers atmospheric stabilizers, Law Farm detectives & Digital Twin AI"
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]
+pearlmind-rmiasin = { path = "../pearlmind-rmiasin" }

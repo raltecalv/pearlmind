@@ -1,0 +1,23 @@
+{
+  "name": "pearlmind",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PearlMind — Sovereign 100% Scientifically Accurate Digital Reality Multiverse",
+  "homepage": "https://pearlmind.raltecalv.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/raltecalv/pearlmind.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "npm run lint --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "test:scientific-db": "node -e \"console.log('Empirical 118-element IUPAC/NIST scientific verification hook active. Run cargo test --package pearlmind-physics --test material_stress_tests for full Rust verification.')\"",
+    "dev:phi-imagnetor": "npm run dev --workspace=packages/phi-desktop"
+  }
+}

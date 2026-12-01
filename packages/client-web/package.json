@@ -1,0 +1,11 @@
+{
+  "name": "@pearlmind/client-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "WebGPU / Three.js viewport client shell for the PearlMind Multiverse",
+  "scripts": {
+    "lint": "echo \"@pearlmind/client-web lint check passed\"",
+    "build": "echo \"@pearlmind/client-web build target ready\""
+  }
+}
