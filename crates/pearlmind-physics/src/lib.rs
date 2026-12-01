@@ -17,7 +17,12 @@ pub fn thermal_expansion_meters(alpha_l: f64, length_m: f64, delta_temp_k: f64) 
 }
 
 /// Binary structural integrity check (1 = intact, 0 = yielded/ruptured).
-pub fn binary_structural_integrity(applied_stress_mpa: f64, tensile_strength_mpa: f64, temp_k: f64, melting_point_k: f64) -> u8 {
+pub fn binary_structural_integrity(
+    applied_stress_mpa: f64,
+    tensile_strength_mpa: f64,
+    temp_k: f64,
+    melting_point_k: f64,
+) -> u8 {
     if applied_stress_mpa < tensile_strength_mpa && temp_k < melting_point_k {
         1
     } else {
